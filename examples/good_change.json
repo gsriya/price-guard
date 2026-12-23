@@ -1,0 +1,13 @@
+{
+  "old": {
+    "pro_gbp_m": {"id": "pro_gbp_m", "product": "pro", "currency": "gbp", "unit_amount": 1200, "interval": "month"}
+  },
+  "new": [
+    {"id": "pro_usd_m", "product": "pro", "currency": "usd", "unit_amount": 1500, "interval": "month"},
+    {"id": "pro_gbp_m", "product": "pro", "currency": "gbp", "unit_amount": 1200, "interval": "month"},
+    {"id": "pro_eur_m", "product": "pro", "currency": "eur", "unit_amount": 1400, "interval": "month"},
+    {"id": "pro_jpy_m", "product": "pro", "currency": "jpy", "unit_amount": 2250, "interval": "month"},
+    {"id": "pro_kwd_m", "product": "pro", "currency": "kwd", "unit_amount": 4600, "interval": "month"},
+    {"id": "pro_usd_y", "product": "pro", "currency": "usd", "unit_amount": 14400, "interval": "year"}
+  ]
+}
